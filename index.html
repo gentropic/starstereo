@@ -44,13 +44,13 @@
 have been written in 1993, and still a working tool today.</p>
 
 <p>
-  <a class="button" href="downloads/starstereo.zip">Download (ZIP, 766 KB)</a>
-  <a class="button plain" href="downloads/starstereo-manual.pdf">User's Guide (PDF, 5.9 MB)</a>
-  <a class="button plain" href="downloads/starstereo-manual-a5.pdf">A5 print edition (PDF, 5.9 MB)</a>
+  <a class="button" href="downloads/starstereo.zip">Download (ZIP, 800 KB)</a>
+  <a class="button plain" href="downloads/starstereo-manual.pdf">User's Guide (PDF, 6.8 MB)</a>
+  <a class="button plain" href="downloads/starstereo-manual-a5.pdf">A5 print edition (PDF, 6.8 MB)</a>
 </p>
 
 <figure>
-  <img src="img/star93-welcome.png" width="1078" height="749" alt="StarStereo 93 on Windows: 195 joints from a road cut, on an equal-area net with Kamb contours, and the statistics of their poles beside it.">
+  <img src="img/star93-welcome.png" width="1084" height="752" alt="StarStereo 93 on Windows: 195 joints from a road cut, on an equal-area net with Kamb contours, and the statistics of their poles beside it.">
   <figcaption>StarStereo 93 for Windows, with the road cut the guide works through: 195 joints, Kamb contours, and
   the statistics of their poles.</figcaption>
 </figure>
@@ -67,7 +67,8 @@ have been written in 1993, and still a working tool today.</p>
 slips, fold axes, lineations, the planes logged down a drill core.</p>
 <ul>
   <li>Equal-area and equal-angle nets; poles, great circles, and any number of datasets as layers.</li>
-  <li>Contours: Kamb, 1% counting, modified Kamb, and kernel density.</li>
+  <li>Contours: Kamb, 1% counting, modified Kamb, and kernel density, counted over the sphere itself: turn the view
+    and they turn with it, as you drag.</li>
   <li>Statistics: the orientation tensor, Fisher, Bingham and Kent; sets found by expectation-maximisation; Terzaghi
     weighting; two groups compared.</li>
   <li>Folds, rotations and untilting, the geometry calculator, oriented drill core.</li>
@@ -75,12 +76,13 @@ slips, fold axes, lineations, the planes logged down a drill core.</p>
   <li>Kinematic analysis of rock slopes (planar, wedge and toppling), with the zones drawn on the net.</li>
   <li>Reports in plain text or RTF, with every method cited and a fingerprint of the data; figures as PDF, EPS,
     WMF, DXF or HP-GL.</li>
-  <li>A small scripting language, GCS, for repeating an analysis, and report templates.</li>
+  <li>A small scripting language, GCS, for repeating an analysis, with a menu for your own scripts, and report
+    templates; example scripts that make their own data, to see what a statistic means.</li>
 </ul>
 
 <div class="pair">
   <figure>
-    <img src="img/star93-kin-planar.png" width="1078" height="749" alt="Kinematic analysis of a slope face: the planar sliding zone hatched on the net, the planes that could slide ringed.">
+    <img src="img/star93-kin-planar.png" width="1084" height="752" alt="Kinematic analysis of a slope face: the planar sliding zone hatched on the net, the planes that could slide ringed.">
     <figcaption>Kinematic analysis of a slope: the planes that could slide, ringed.</figcaption>
   </figure>
   <figure>
@@ -88,6 +90,13 @@ slips, fold axes, lineations, the planes logged down a drill core.</p>
     <figcaption>The same data in StarStereo 1.9 on a CGA screen.</figcaption>
   </figure>
 </div>
+
+<figure>
+  <img src="img/star93-console-turned.png" width="1084" height="752" alt="StarStereo 93 with three layers drawn by a script at three concentrations, the view turned from the console to look down their mean pole, 40 towards 300: the contours and the net turned with it, the console below showing what the script printed.">
+  <figcaption>A script, KAPPA.GCS, draws three sets about one pole at three concentrations, and counts back the
+  kappa it drew each with; then <code>look 40-&gt;300</code> at the console looks down their mean pole, the contours and the net turned
+  with it.</figcaption>
+</figure>
 
 <h2>Three programs, one engine</h2>
 <p>All three share one engine and do their arithmetic in whole numbers, with no floating point anywhere, so a
@@ -105,9 +114,9 @@ administrator needed) and can remove it again.</p>
 <h2>Downloads</h2>
 <table>
   <tr><th>File</th><th class="hide-narrow">What it is</th><th>Size</th></tr>
-  <tr><td><a href="downloads/starstereo.zip">starstereo.zip</a></td><td class="hide-narrow">Everything, in a folder: the three programs, Setup, the samples and scripts, and the MCP adapter</td><td class="n">766 KB</td></tr>
-  <tr><td><a href="downloads/starstereo-manual.pdf">starstereo-manual.pdf</a></td><td class="hide-narrow">The User's Guide</td><td class="n">5.9 MB</td></tr>
-  <tr><td><a href="downloads/starstereo-manual-a5.pdf">starstereo-manual-a5.pdf</a></td><td class="hide-narrow">The User's Guide, the A5 print edition: the same book, laid out to print and bind</td><td class="n">5.9 MB</td></tr>
+  <tr><td><a href="downloads/starstereo.zip">starstereo.zip</a></td><td class="hide-narrow">Everything, in a folder: the three programs, Setup, the samples and scripts, and the MCP adapter</td><td class="n">800 KB</td></tr>
+  <tr><td><a href="downloads/starstereo-manual.pdf">starstereo-manual.pdf</a></td><td class="hide-narrow">The User's Guide</td><td class="n">6.8 MB</td></tr>
+  <tr><td><a href="downloads/starstereo-manual-a5.pdf">starstereo-manual-a5.pdf</a></td><td class="hide-narrow">The User's Guide, the A5 print edition: the same book, laid out to print and bind</td><td class="n">6.8 MB</td></tr>
   <tr><td><a href="downloads/starstereo-1440k.img">starstereo-1440k.img</a></td><td class="hide-narrow">3½-inch 1.44 MB disk: everything</td><td class="n">1.4 MB</td></tr>
   <tr><td><a href="downloads/starstereo-1440k-boot93.img">starstereo-1440k-boot93.img</a></td><td class="hide-narrow">A disk that starts a PC (FreeDOS) with StarStereo 93: booted, it runs as 1.9; in Windows, the full program</td><td class="n">1.4 MB</td></tr>
   <tr><td><a href="downloads/starstereo-1440k-boot30.img">starstereo-1440k-boot30.img</a></td><td class="hide-narrow">A disk that starts a PC (FreeDOS) into StarStereo 3.0</td><td class="n">1.4 MB</td></tr>
@@ -134,18 +143,18 @@ they use, sources inside, are in the list above. The other images carry no FreeD
 <code>certutil -hashfile starstereo.zip SHA256</code> on Windows, <code>sha256sum starstereo.zip</code> on Linux,
 <code>shasum -a 256 starstereo.zip</code> on macOS.</p>
 <table>
-  <tr><td class="mono">starstereo.zip</td><td class="hash">0a4f3a6e56d26ddd6e16de206fd32616113ee8483eb4e0bc1c1baa61c4fd13a4</td></tr>
-  <tr><td class="mono">starstereo-manual.pdf</td><td class="hash">962df909d7d15948633f18adaa80a3c0642ccd7dcc1f290c3911923be461751f</td></tr>
-  <tr><td class="mono">starstereo-manual-a5.pdf</td><td class="hash">d0d78bcd66a6eca29a3bc927514c4127ddb2f2e07876d87a88f31991f734692a</td></tr>
-  <tr><td class="mono">starstereo-1440k.img</td><td class="hash">f6230b2943756712620107219bee6d76ee2f36751b80724877e2fd5b31eb27be</td></tr>
-  <tr><td class="mono">starstereo-1440k-boot93.img</td><td class="hash">92f5c60ce6b6f3ae20b161724970f60ba6cd015a1b2846a127bdd654c3967f6b</td></tr>
-  <tr><td class="mono">starstereo-1440k-boot30.img</td><td class="hash">889841100162495d128ad53341358b4bbae09641bbda2e3e6eadaf2963118b34</td></tr>
-  <tr><td class="mono">starstereo-2880k.img</td><td class="hash">308f4e14a7f9b7f116c60297791e91ba5e20ae950bae9f624f2c893c628ea312</td></tr>
-  <tr><td class="mono">starstereo-1200k-disk1.img</td><td class="hash">075a36710c5676bf339ae7bc6baaff98c69ce72ed9cda364d9e544d58621e9c6</td></tr>
-  <tr><td class="mono">starstereo-1200k-disk2.img</td><td class="hash">828925cc66591b9ead758d5c571f0e6341867489e769f7d0c30073213c09ea57</td></tr>
-  <tr><td class="mono">starstereo-720k.img</td><td class="hash">5e2ed73168ba14d49891d7d30314707f37d3ad8efe928263dfaa88f24063328e</td></tr>
-  <tr><td class="mono">starstereo-360k.img</td><td class="hash">fbbaa0bd2706c5bfd31961dcfed765f3f4ad20e3efd0b264d2de46337e2befa0</td></tr>
-  <tr><td class="mono">starstereo-360k-boot.img</td><td class="hash">de380662077a861602e5edddd09861279b03036403e47724125b0666fe70a2c1</td></tr>
+  <tr><td class="mono">starstereo.zip</td><td class="hash">785dda953b7db94aa1c946300ebd8eea6260727ddf67164ae98e29b8e3264dcb</td></tr>
+  <tr><td class="mono">starstereo-manual.pdf</td><td class="hash">59f84d1472de98b18f10c730675956e0307a45eb7a65e55786f2f7ba43631cec</td></tr>
+  <tr><td class="mono">starstereo-manual-a5.pdf</td><td class="hash">c4e472c6cc4f86706abe2d9e119092d5a2d5b0f46f572e93d71ce48b8277c9cf</td></tr>
+  <tr><td class="mono">starstereo-1440k.img</td><td class="hash">33ff039e33a136dfd2efd327410366bb4698788d6aa91614537762f210419d4c</td></tr>
+  <tr><td class="mono">starstereo-1440k-boot93.img</td><td class="hash">a1d5f749a1eff5bca4debc77c8b8b4e843f913cb61b9a3e8eb19a27f5e7378a2</td></tr>
+  <tr><td class="mono">starstereo-1440k-boot30.img</td><td class="hash">c69a5f41d73d9bebd49f9ede336e50f6885727638db93c8aa42b001211060339</td></tr>
+  <tr><td class="mono">starstereo-2880k.img</td><td class="hash">0a28fb818ac28c2f4158ac282081fb1e8f25e1df6c6910457af413c8ad723d1f</td></tr>
+  <tr><td class="mono">starstereo-1200k-disk1.img</td><td class="hash">28ed794918b227cd711dd4f10e916fbee15e59e238847f3941d3066b26d1b392</td></tr>
+  <tr><td class="mono">starstereo-1200k-disk2.img</td><td class="hash">efec3597af66e3bad0aabd835a1428aa160d151d76aa1d98eccf2da8bf8f9c9d</td></tr>
+  <tr><td class="mono">starstereo-720k.img</td><td class="hash">8b7253834e07b9b9cedbbaa24362f4f2f109d11c438eaab4074151ab66869541</td></tr>
+  <tr><td class="mono">starstereo-360k.img</td><td class="hash">da2495df19f217c544ae921b8047fe438de0a477420614b0bd3f34eff5676763</td></tr>
+  <tr><td class="mono">starstereo-360k-boot.img</td><td class="hash">94f3c1a16deead0a9ed4ceb2d06a570c59113d3e86714e57533df94d9ac66c8c</td></tr>
   <tr><td class="mono">freedos-kernel.zip</td><td class="hash">1efdba830a473891bf4c5c81e1858d86c247a0c2a03f00d69b5f40969c442905</td></tr>
   <tr><td class="mono">freedos-freecom.zip</td><td class="hash">25fef0309e94e87b88b634452b780bd2821fb6d94b0d0e149ad97633ea7d6be7</td></tr>
 </table>
@@ -154,11 +163,17 @@ they use, sources inside, are in the list above. The other images carry no FreeD
 <p>StarStereo is free software under the MIT licence. Its source, tests and the guide's sources are in the
 <a href="https://github.com/gentropic/auditable/tree/main/tools/starstereo">auditable repository</a>; this site holds
 only what is built from them.</p>
+<p>StarStereo is heavily inspired by OpenStereo, the open-source stereonet program begun by Carlos Grohmann and
+Ginaldo Campanha (Grohmann &amp; Campanha 2010), and rewritten as OpenStereo 2 by Arthur Endlein for his master's; its
+current development, by Carlos Grohmann, is at
+<a href="https://github.com/spamlab-usp/openstereo">github.com/spamlab-usp/openstereo</a>.
+StarStereo shares no code with OpenStereo: it was written from scratch in C, its methods taken from the papers cited
+in the guide.</p>
 <p>Windows, MS-DOS, Win32s and Word are Microsoft's. Other programs mentioned in the guide belong to their makers.
 None of them endorses StarStereo.</p>
 
 <footer>
-  StarStereo built 2026-12-02 · made by Arthur Endlein Correia, <a href="https://gentropic.org">Geoscientific Chaos Union</a>, with Claude
+  StarStereo built 2026-12-03 · made by Arthur Endlein Correia, <a href="https://gentropic.org">Geoscientific Chaos Union</a>, with Claude
 </footer>
 
 </main>
